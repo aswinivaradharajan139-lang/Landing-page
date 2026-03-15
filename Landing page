@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FoodieExpress</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h2 class="logo">FoodieExpress</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">Popular</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+<h1>Fresh & Tasty Food Delivered</h1>
+<p>
+Order delicious meals from your favorite restaurants.
+Fast delivery, fresh ingredients, and amazing taste.
+</p>
+
+<button>Order Food</button>
+</div>
+
+<div class="hero-img">
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+</div>
+
+</section>
+
+
+<section class="foods">
+
+<h2 class="title">Popular Dishes</h2>
+
+<div class="food-container">
+
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd">
+<h3>Burger</h3>
+<p>Juicy grilled burger with cheese</p>
+</div>
+
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+<h3>Healthy Salad</h3>
+<p>Fresh vegetables and healthy dressing</p>
+</div>
+
+<div class="food-card">
+<img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+<h3>Pizza</h3>
+<p>Hot cheesy pizza with toppings</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="features">
+
+<div class="feature">
+<h3>🚚 Fast Delivery</h3>
+<p>Your food arrives quickly and safely.</p>
+</div>
+
+<div class="feature">
+<h3>⭐ Best Quality</h3>
+<p>Fresh ingredients and top restaurants.</p>
+</div>
+
+<div class="feature">
+<h3>💳 Easy Payment</h3>
+<p>Secure online and cash payments.</p>
+</div>
+
+</section>
+
+
+<footer>
+<p>© 2026 FoodieExpress | Food Delivery App</p>
+</footer>
+
+</body>
+</html>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#fafafa;
+}
+
+/* Header */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:#ff5a5f;
+color:white;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-size:16px;
+}
+
+/* Hero Section */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:60px;
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero-text h1{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.hero-text p{
+font-size:18px;
+margin-bottom:20px;
+color:#555;
+}
+
+button{
+padding:12px 25px;
+background:#ff5a5f;
+color:white;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+.hero-img img{
+width:400px;
+border-radius:15px;
+}
+
+/* Popular Food */
+
+.title{
+text-align:center;
+margin-top:40px;
+font-size:30px;
+}
+
+.food-container{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:40px;
+}
+
+.food-card{
+background:white;
+border-radius:10px;
+width:220px;
+text-align:center;
+padding:15px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.food-card img{
+width:100%;
+height:150px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+/* Features */
+
+.features{
+display:flex;
+justify-content:center;
+gap:40px;
+padding:40px;
+background:#fff0f0;
+}
+
+.feature{
+text-align:center;
+max-width:200px;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:20px;
+background:#ff5a5f;
+color:white;
+margin-top:30px;
+}
